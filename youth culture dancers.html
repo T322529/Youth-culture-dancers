@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Youth Culture Dancers — Basotho Traditional Dance Troupe</title>
+<meta name="description" content="Youth Culture Dancers, founded by Thabo Hlalele, is a premier Basotho traditional dance troupe from Lesotho." />
+<script src="https://cdn.tailwindcss.com"></script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500;600&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#161310; --fg:#f1ead9; --muted:#8a8275;
+    --gold:#d9b66a; --gold-soft:#efd79a; --gold-deep:#a8823f;
+    --border:rgba(217,182,106,.18);
+  }
+  *{border-color:var(--border)}
+  html{scroll-behavior:smooth}
+  body{background:var(--bg);color:var(--fg);font-family:'Inter',sans-serif;-webkit-font-smoothing:antialiased}
+  h1,h2,h3,h4{font-family:'Cormorant Garamond',serif;font-weight:500;letter-spacing:-.01em}
+  .font-display{font-family:'Cormorant Garamond',serif}
+  .text-gold{color:var(--gold)}
+  .text-muted{color:var(--muted)}
+  .bg-gold{background:var(--gold);color:#100d0a}
+  .border-gold{border:1px solid rgba(217,182,106,.35)}
+  .tracking-luxury{letter-spacing:.32em}
+  .hairline{height:1px;background:linear-gradient(90deg,transparent,var(--gold) 50%,transparent)}
+  .text-gold-gradient{
+    background:linear-gradient(135deg,var(--gold-deep),var(--gold),var(--gold-soft),var(--gold));
+    -webkit-background-clip:text;background-clip:text;color:transparent;
+  }
+  ::selection{background:var(--gold);color:#100d0a}
+  @keyframes slowZoom{from{transform:scale(1.05)}to{transform:scale(1.15)}}
+  .slow-zoom{animation:slowZoom 18s ease-in-out infinite alternate}
+  @keyframes fadeUp{from{opacity:0;transform:translateY(20px)}to{opacity:1;transform:translateY(0)}}
+  .fade-up{animation:fadeUp .9s cubic-bezier(.22,1,.36,1) both}
+</style>
+</head>
+<body>
+
+<!-- HEADER -->
+<header class="fixed top-0 inset-x-0 z-50 backdrop-blur-md bg-[#161310]/70 border-b">
+  <div class="mx-auto max-w-7xl px-6 lg:px-10 h-20 flex items-center justify-between">
+    <a href="#" class="flex items-center gap-3">
+      <!-- Replace src with your logo file -->
+      <img src="ycd.gif.jpeg" alt="Youth Culture Dancers" class="h-12 w-12 object-contain" />
+      <div class="hidden sm:flex flex-col leading-none">
+        <span class="font-display text-base text-gold-gradient">Youth Culture</span>
+        <span class="text-[10px] tracking-luxury uppercase text-muted">Dancers · Lesotho</span>
+      </div>
+    </a>
+    <nav class="hidden md:flex items-center gap-10 text-xs tracking-luxury uppercase text-muted">
+      <a href="#home" class="hover:text-gold">Home</a>
+      <a href="#about" class="hover:text-gold">About</a>
+      <a href="#repertoire" class="hover:text-gold">Performances</a>
+      <a href="#book" class="hover:text-gold">Book</a>
+      <a href="#contact" class="hover:text-gold">Contact</a>
+    </nav>
+    <a href="#book" class="hidden md:inline-flex border-gold px-5 py-3 text-xs tracking-luxury uppercase text-gold hover:bg-gold hover:text-[#100d0a] transition">Hire the Troupe</a>
+  </div>
+</header>
+
+<!-- HERO -->
+<section id="home" class="relative h-screen min-h-[680px] w-full overflow-hidden">
+  <img src="https://images.unsplash.com/photo-1547036967-23d11aacaee0?w=1600" alt="" class="absolute inset-0 h-full w-full object-cover opacity-70 slow-zoom" />
+  <div class="absolute inset-0 bg-gradient-to-t from-[#161310] via-[#161310]/60 to-[#161310]/30"></div>
+  <div class="absolute inset-0 bg-gradient-to-r from-[#161310]/80 via-transparent to-[#161310]/40"></div>
+
+  <div class="relative h-full mx-auto max-w-7xl px-6 lg:px-10 flex flex-col justify-end pb-24">
+    <div class="fade-up max-w-3xl">
+      <div class="flex items-center gap-4 mb-8">
+        <span class="hairline w-16"></span>
+        <span class="text-xs tracking-luxury uppercase text-gold">Est. Lesotho · Maseru</span>
+      </div>
+      <h1 class="text-6xl sm:text-7xl lg:text-[9rem] leading-[0.9] mb-8">
+        The Heartbeat<br />of <em class="text-gold-gradient not-italic font-light">Lesotho.</em>
+      </h1>
+      <p class="text-base sm:text-lg text-muted max-w-xl leading-relaxed mb-10">
+        Youth Culture Dancers is a Basotho traditional dance company founded by Thabo Hlalele —
+        guarding the rhythm, song and story of the mountain kingdom for a new generation.
+      </p>
+      <div class="flex flex-wrap gap-4">
+        <a href="#book" class="bg-gold px-7 py-4 text-xs tracking-luxury uppercase hover:opacity-90">Book a Performance ↗️</a>
+        <a href="#repertoire" class="border-gold px-7 py-4 text-xs tracking-luxury uppercase text-gold hover:bg-gold/10">View Repertoire</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- STATS -->
+<section class="border-y py-12">
+  <div class="mx-auto max-w-7xl px-6 lg:px-10 grid grid-cols-2 md:grid-cols-4 gap-10">
+    <div><p class="font-display text-5xl text-gold-gradient">7+</p><p class="text-xs tracking-luxury uppercase text-muted mt-2">Years on stage</p></div>
+    <div><p class="font-display text-5xl text-gold-gradient">13</p><p class="text-xs tracking-luxury uppercase text-muted mt-2">Active dancers</p></div>
+    <div><p class="font-display text-5xl text-gold-gradient">180+</p><p class="text-xs tracking-luxury uppercase text-muted mt-2">Performances</p></div>
+    <div><p class="font-display text-5xl text-gold-gradient">1</p><p class="text-xs tracking-luxury uppercase text-muted mt-2">Countries toured</p></div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about" class="mx-auto max-w-7xl px-6 lg:px-10 py-32 grid lg:grid-cols-12 gap-12 items-center">
+  <div class="lg:col-span-5">
+    <img src="ycd.gif.jpeg" alt="" class="h-28 w-28 object-contain mb-8" />
+    <span class="text-xs tracking-luxury uppercase text-gold">Our purpose</span>
+    <h2 class="text-5xl lg:text-6xl mt-4 leading-tight">Heritage in <em class="text-gold-gradient not-italic">motion.</em></h2>
+  </div>
+  <div class="lg:col-span-6 lg:col-start-7 space-y-6 text-muted leading-relaxed">
+    <p class="text-lg">From the highlands of Lesotho to international festival stages, Youth Culture Dancers carries the living archive of Basotho song and movement — the soft prayer of Mokhibo, the thundering stamp of Ndlamo.</p>
+    <p>Under the direction of founder <span class="text-[var(--fg)]">Thabo Hlalele</span>, the troupe mentors young dancers in their craft and cultural lineage.</p>
+  </div>
+</section>
+
+<!-- REPERTOIRE -->
+<section id="repertoire" class="border-t">
+  <div class="mx-auto max-w-7xl px-6 lg:px-10 py-24">
+    <div class="flex items-end justify-between mb-16 flex-wrap gap-6">
+      <div>
+        <span class="text-xs tracking-luxury uppercase text-gold">Repertoire</span>
+        <h2 class="text-5xl lg:text-6xl mt-3">Three sacred dances.</h2>
+      </div>
+    </div>
+    <div class="grid md:grid-cols-3 gap-6">
+      <!-- Card -->
+      <article class="group">
+        <div class="relative overflow-hidden aspect-[4/5] mb-5">
+          <img src="Mokhibo.gif" class="h-full w-full object-cover transition-transform duration-1000 group-hover:scale-105" alt="Mokhibo" />
+          <div class="absolute inset-0 bg-gradient-to-t from-[#161310]/80 to-transparent"></div>
+        </div>
+        <p class="text-xs tracking-luxury uppercase text-gold">Kneeling dance of the women</p>
+        <h3 class="font-display text-3xl mt-2 mb-3">Mokhibo</h3>
+        <p class="text-sm text-muted leading-relaxed">A graceful conversation between shoulder, breath and earth.</p>
+      </article>
+      <article class="group">
+        <div class="relative overflow-hidden aspect-[4/5] mb-5">
+          <img src="mohobelo.gif" class="h-full w-full object-cover transition-transform duration-1000 group-hover:scale-105" alt="Mohobelo" />
+          <div class="absolute inset-0 bg-gradient-to-t from-[#161310]/80 to-transparent"></div>
+        </div>
+        <p class="text-xs tracking-luxury uppercase text-gold">The men's stomp</p>
+        <h3 class="font-display text-3xl mt-2 mb-3">Mohobelo</h3>
+        <p class="text-sm text-muted leading-relaxed">Power, height and the thunder of bare feet on red soil.</p>
+      </article>
+      <article class="group">
+        <div class="relative overflow-hidden aspect-[4/5] mb-5">
+          <img src="goup.gif.jpeg" class="h-full w-full object-cover transition-transform duration-1000 group-hover:scale-105" alt="Setepe" />
+          <div class="absolute inset-0 bg-gradient-to-t from-[#161310]/80 to-transparent"></div>
+        </div>
+        <p class="text-xs tracking-luxury uppercase text-gold">Ankle song</p>
+        <h3 class="font-display text-3xl mt-2 mb-3">Setepe</h3>
+        <p class="text-sm text-muted leading-relaxed">Beadwork sings with every step — the dance you hear before you see.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- QUOTE -->
+<section class="mx-auto max-w-5xl px-6 lg:px-10 py-32 text-center">
+  <span class="hairline w-24 mx-auto block mb-10"></span>
+  <blockquote class="font-display text-3xl sm:text-4xl lg:text-5xl leading-tight">
+    <span class="text-gold-gradient">"</span>We do not perform our culture — we live it, and we lend you our heartbeat for the length of a song.<span class="text-gold-gradient">"</span>
+  </blockquote>
+  <p class="mt-10 text-xs tracking-luxury uppercase text-muted">Thabo Hlalele · Founder & Artistic Director</p>
+</section>
+
+<!-- BOOK CTA -->
+<section id="book" class="border-t">
+  <div class="mx-auto max-w-7xl px-6 lg:px-10 py-24 grid md:grid-cols-2 gap-10 items-center">
+    <h2 class="text-4xl lg:text-5xl leading-tight">Bring Lesotho<br />to your stage.</h2>
+    <div class="space-y-6">
+      <p class="text-muted leading-relaxed">Festivals, weddings, state functions, conferences, brand activations — we tailor every performance to the occasion.</p>
+      <a href="https://wa.me/[57881394]" class="inline-flex bg-gold px-7 py-4 text-xs tracking-luxury uppercase">Request a booking ↗️</a>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer id="contact" class="border-t mt-10">
+  <div class="mx-auto max-w-7xl px-6 lg:px-10 py-20 grid gap-12 md:grid-cols-4">
+    <div class="md:col-span-2 space-y-5">
+      <img src="photo.gif.jpeg" alt="" class="h-60 w-60 object-contain" />
+      <p class="max-w-sm text-sm text-muted leading-relaxed">Preserving the heartbeat of Basotho heritage through Mokhibo, Mohobelo and the songs of the mountain kingdom.</p>
+      <p class="text-xs tracking-luxury uppercase text-gold">Founded by Thabo Hlalele</p>
+    </div>
+    <div class="space-y-4">
+      <p class="text-xs tracking-luxury uppercase text-muted">Explore</p>
+      <ul class="space-y-2 text-sm">
+        <li><a href="#about" class="hover:text-gold">Our Story</a></li>
+        <li><a href="#repertoire" class="hover:text-gold">Performances</a></li>
+        <li><a href="#book" class="hover:text-gold">Book the Troupe</a></li>
+      </ul>
+    </div>
+    <div class="space-y-4">
+      <p class="text-xs tracking-luxury uppercase text-muted">Contact</p>
+      <ul class="space-y-2 text-sm text-muted">
+        <li>Maseru, Lesotho</li>
+        <li>+266 57881394</li>
+        <li>hlalelethabo35@gmail.com</li>
+      </ul>
+    </div>
+  </div>
+  <div class="border-t">
+    <div class="mx-auto max-w-7xl px-6 lg:px-10 py-6 flex flex-col md:flex-row justify-between gap-3 text-xs tracking-luxury uppercase text-muted">
+      <p>© 2026 Youth Culture Dancers</p>
+      <p>Khotso · Pula · Nala</p>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>
